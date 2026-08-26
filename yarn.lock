@@ -1862,6 +1862,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@react-native-async-storage/async-storage@npm:>=1.17.0":
+  version: 3.1.1
+  resolution: "@react-native-async-storage/async-storage@npm:3.1.1"
+  dependencies:
+    idb: "npm:8.0.3"
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  checksum: 10c0/20d34973b0a4d1acc133556c52daa59b9826f676abdc351f12c70feb4d557b66e279d1c880662bbfe037b7d79bf64fdee759a5217781c47cd20fd8ba0e0e1b24
+  languageName: node
+  linkType: hard
+
 "@react-native/assets-registry@npm:0.83.6":
   version: 0.83.6
   resolution: "@react-native/assets-registry@npm:0.83.6"
@@ -2153,21 +2165,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@transcend-io/cm-mobile-ui-react-native@npm:0.9.0":
-  version: 0.9.0
-  resolution: "@transcend-io/cm-mobile-ui-react-native@npm:0.9.0"
+"@transcend-io/cm-mobile-ui-react-native@npm:0.9.1":
+  version: 0.9.1
+  resolution: "@transcend-io/cm-mobile-ui-react-native@npm:0.9.1"
   dependencies:
     "@transcend-io/airgap.js-types": "npm:^12.12.2"
     "@transcend-io/internationalization": "npm:^4.1.1"
     "@transcend-io/privacy-types": "npm:^5.8.5"
     "@transcend-io/type-utils": "npm:^1.2.0"
     react-intl: "npm:6.2.5"
+    uuid: "npm:^14.0.2"
   peerDependencies:
+    "@react-native-async-storage/async-storage": ">=1.17.0"
     react: "*"
     react-native: "*"
     react-native-safe-area-context: "*"
     react-native-svg: "*"
-  checksum: 10c0/83ace64b445b1a0d532530884e7b0802291e538b79fb0ef7501be4a75be4606c7790ee01023b861156d2f270b55d9732347967990045e62326a2e674ccf6535c
+  peerDependenciesMeta:
+    "@react-native-async-storage/async-storage":
+      optional: true
+  checksum: 10c0/6b3dd463f6cdb1f747330d914ec11cb67660ca72623ed7ad7f849fbf1bdb555d03c17e362da2e3ef2f0f17603649336c7d9404eabcf68242f4d97f02f832c2bc
   languageName: node
   linkType: hard
 
@@ -3997,6 +4014,13 @@ __metadata:
   version: 1.1.0
   resolution: "hyphenate-style-name@npm:1.1.0"
   checksum: 10c0/bfe88deac2414a41a0d08811e277c8c098f23993d6a1eb17f14a0f11b54c4d42865a63d3cfe1914668eefb9a188e2de58f38b55a179a238fd1fef606893e194f
+  languageName: node
+  linkType: hard
+
+"idb@npm:8.0.3":
+  version: 8.0.3
+  resolution: "idb@npm:8.0.3"
+  checksum: 10c0/421cd9a3281b7564528857031cc33fd9e95753f8191e483054cb25d1ceea7303a0d1462f4f69f5b41606f0f066156999e067478abf2460dfcf9cab80dae2a2b2
   languageName: node
   linkType: hard
 
@@ -6357,7 +6381,8 @@ __metadata:
   dependencies:
     "@expo/metro-runtime": "npm:~55.0.10"
     "@expo/vector-icons": "npm:^15.0.2"
-    "@transcend-io/cm-mobile-ui-react-native": "npm:0.9.0"
+    "@react-native-async-storage/async-storage": "npm:>=1.17.0"
+    "@transcend-io/cm-mobile-ui-react-native": "npm:0.9.1"
     "@types/react": "npm:~19.2.10"
     expo: "npm:~55.0.18"
     expo-dev-client: "npm:~55.0.28"
@@ -6499,6 +6524,15 @@ __metadata:
   version: 1.0.1
   resolution: "utils-merge@npm:1.0.1"
   checksum: 10c0/02ba649de1b7ca8854bfe20a82f1dfbdda3fb57a22ab4a8972a63a34553cf7aa51bc9081cf7e001b035b88186d23689d69e71b510e610a09a4c66f68aa95b672
+  languageName: node
+  linkType: hard
+
+"uuid@npm:^14.0.2":
+  version: 14.0.2
+  resolution: "uuid@npm:14.0.2"
+  bin:
+    uuid: dist-node/bin/uuid
+  checksum: 10c0/88906237004db370b013129c8372a2149f6fa1aad7a5f78fa65ddf2ba0a8663097022300d81fa01f551efee9d6bbe8c7ab140dc6d49f1b03d289f855096990c9
   languageName: node
   linkType: hard
 
