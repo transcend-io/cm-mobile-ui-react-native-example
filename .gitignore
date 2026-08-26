@@ -1,0 +1,7 @@
+# These folders are generated with prebuild (CNG)
+android/
+ios/
+node_modules/
+.expo/
+.DS_Store
+.yarn/install-state.gz
