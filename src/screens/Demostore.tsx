@@ -1,4 +1,6 @@
 import { Feather } from '@expo/vector-icons';
+import { useConsent, useConsentUI } from '@transcend-io/cm-mobile-ui-react-native';
+import { useEffect, useState } from 'react';
 import {
   Image,
   ScrollView,
@@ -7,10 +9,9 @@ import {
   useWindowDimensions,
   View,
 } from 'react-native';
-import { SvgUri } from 'react-native-svg';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { useConsent, useConsentUI } from '@transcend-io/cm-mobile-ui-react-native';
-import { useEffect, useState } from 'react';
+import { SvgUri } from 'react-native-svg';
+import { ArchitectureBadge } from '../components/ArchitectureBadge';
 
 const PRODUCT_CARDS = [
   {
@@ -49,10 +50,10 @@ export function DemoStore() {
     getSdkConsentStatus('io.transcend.test.tracker').then((status) => {
       setShowAds(status === 'ALLOW');
     });
-  }, [consent, getSdkConsentStatus])
+  }, [consent, getSdkConsentStatus]);
 
   return (
-    <SafeAreaView edges={['top']} style={[styles.safeArea]}>
+    <SafeAreaView edges={['top']} style={styles.safeArea}>
       <View style={styles.root}>
         <View style={styles.storeHeader}>
           <Feather color="#ffffff" name="shopping-cart" size={24} />
@@ -61,6 +62,7 @@ export function DemoStore() {
             <Text style={styles.storeTab}>New Arrivals</Text>
             <Text style={styles.storeTab}>Featured</Text>
           </View>
+          <ArchitectureBadge />
         </View>
 
         <ScrollView
@@ -70,7 +72,6 @@ export function DemoStore() {
           ]}
         >
           <View style={styles.productGrid}>
-            {/* Hero Card */}
             <View
               style={[
                 styles.productCard,
@@ -94,7 +95,6 @@ export function DemoStore() {
               </View>
             </View>
 
-            {/* Row of Small Cards */}
             <View style={styles.productRow}>
               {PRODUCT_CARDS.slice(1).map((product) => (
                 <View

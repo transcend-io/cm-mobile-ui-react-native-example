@@ -1,33 +1,28 @@
 {
-  "name": "transcend-consent-ui-react-native-example",
+  "name": "cm-mobile-ui-react-native-examples",
   "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
+  "packageManager": "yarn@4.11.0",
+  "workspaces": [
+    "apps/*"
+  ],
   "scripts": {
-    "start": "expo start --dev-client",
-    "android": "JAVA_HOME=\"${JAVA_HOME:-/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home}\" expo run:android",
-    "ios": "expo run:ios",
-    "web": "expo start --web",
-    "build:ios": "xcodebuild ONLY_ACTIVE_ARCH=YES -workspace ios/TranscendConsentUiReactNativeExample.xcworkspace -UseNewBuildSystem=YES -scheme TranscendConsentUiReactNativeExample -configuration Debug -sdk iphonesimulator -derivedDataPath ios/build -quiet",
-    "build:android": "JAVA_HOME=\"${JAVA_HOME:-/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home}\" cd android && ./gradlew assembleDebug -DtestBuildType=debug -Dorg.gradle.jvmargs=-Xmx4g",
-    "build:web": "expo export --platform web"
+    "start:legacy": "yarn workspace @transcend-example/legacy start",
+    "start:new": "yarn workspace @transcend-example/new-architecture start",
+    "ios:legacy": "yarn workspace @transcend-example/legacy ios",
+    "ios:new": "yarn workspace @transcend-example/new-architecture ios",
+    "android:legacy": "yarn workspace @transcend-example/legacy android",
+    "android:new": "yarn workspace @transcend-example/new-architecture android",
+    "prebuild:legacy": "yarn workspace @transcend-example/legacy prebuild",
+    "prebuild:new": "yarn workspace @transcend-example/new-architecture prebuild",
+    "build:ios:legacy": "yarn workspace @transcend-example/legacy build:ios",
+    "build:ios:new": "yarn workspace @transcend-example/new-architecture build:ios",
+    "build:android:legacy": "yarn workspace @transcend-example/legacy build:android",
+    "build:android:new": "yarn workspace @transcend-example/new-architecture build:android",
+    "check:deps": "yarn workspace @transcend-example/legacy check:deps && yarn workspace @transcend-example/new-architecture check:deps",
+    "typecheck": "yarn workspace @transcend-example/legacy typecheck && yarn workspace @transcend-example/new-architecture typecheck"
   },
-  "dependencies": {
-    "@expo/metro-runtime": "~55.0.10",
-    "@expo/vector-icons": "^15.0.2",
-    "@react-native-async-storage/async-storage": ">=1.17.0",
-    "@transcend-io/cm-mobile-ui-react-native": "0.9.1",
-    "@types/react": "~19.2.10",
-    "expo": "~55.0.18",
-    "expo-status-bar": "~55.0.5",
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
-    "react-native": "0.83.6",
-    "react-native-safe-area-context": "^5.7.0",
-    "react-native-svg": "^15.15.4",
-    "react-native-web": "~0.21.0",
-    "typescript": "~5.9.2"
-  },
-  "devDependencies": {
-    "expo-dev-client": "~55.0.28"
+  "engines": {
+    "node": ">=20.19.0"
   }
 }

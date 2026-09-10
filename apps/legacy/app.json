@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Transcend CM Legacy Architecture",
+    "slug": "transcend-cm-legacy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "../../assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "../../assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "io.transcend.cmexample.legacy"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "../../assets/android-icon-foreground.png",
+        "backgroundImage": "../../assets/android-icon-background.png",
+        "monochromeImage": "../../assets/android-icon-monochrome.png"
+      },
+      "package": "io.transcend.cmexample.legacy"
+    },
+    "web": {
+      "favicon": "../../assets/favicon.png"
+    },
+    "plugins": [
+      "./plugins/withTranscendIos",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 24
+          }
+        }
+      ]
+    ]
+  }
+}
